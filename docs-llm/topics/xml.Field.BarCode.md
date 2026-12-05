@@ -54,6 +54,8 @@
 
 Файл, в котором есть `Field.BarCode`, читают версии 2026.3.24 и выше: более ранние версии отвергают его целиком, потому что не знают значения `BarCode` перечисления `Area.Parameter.Types`.
 
+Начиная с версии PrintWizard 2026.4 поставляемая XSD включает `BarCode` в `Area.Parameter.Types`, описывает тип `Field.BarCode` и перечисление `BarCode.Sources`, а также включает `Codabar` в `BarCode.Types`. В XSD элемент `<Algorithm>` обязателен и остаётся пустым для `Source="Dataset"`. Элементы `<SourceField>` и `<Format>` необязательны.
+
 ---
 
 См. также: xml.ТипыЗначенийField, штрихкод.Штрихкод, xml.BarCode.Types, xml.BarCode.Sources
