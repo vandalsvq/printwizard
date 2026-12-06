@@ -58,6 +58,7 @@ export default [
           "guide/ch-02-03",
           "guide/ch-02-04",
           "guide/ch-02-05",
+          "guide/tipy-dannyh",
           "guide/ch-02-06",
           "guide/ch-02-07",
           "guide/ch-02-08",
