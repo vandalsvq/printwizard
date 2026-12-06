@@ -125,6 +125,7 @@ export default [
         "label": "Обзор",
         "slug": "history"
       },
+      "history/2027-2027-x",
       "history/2026-2026-x",
       "history/2025-2025-x",
       "history/2024-2024-1",
