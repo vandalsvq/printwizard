@@ -218,6 +218,10 @@
       "Что учесть": "api.исполнитель.ПакетнаяКомандаОграничения"
     }
   },
+  "guide/quick-start.md": {
+    "prefix": "быстрыйстарт",
+    "summary_prefix": "Быстрый старт"
+  },
   "guide/ch-01-01.md": {
     "prefix": "опродукте",
     "summary_prefix": "О продукте"
@@ -226,6 +230,10 @@
     "prefix": "пакетнаяпечать",
     "summary_prefix": "Пакетная печать",
     "split_sections": ["Своя команда пакетной печати"]
+  },
+  "guide/pechat-po-ssylke.md": {
+    "prefix": "печатьпоссылке",
+    "summary_prefix": "Печать по навигационной ссылке"
   },
   "guide/ch-01-05.md": {
     "prefix": "сравнение",

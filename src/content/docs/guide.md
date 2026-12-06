@@ -7,6 +7,7 @@ description: "Документация PrintWizard — конструктора 
 
 ## В этом разделе
 
+* [Быстрый старт](/guide/quick-start/)
 * [Про PrintWizard](/guide/ch-01-01/)
 * [Настройка макета](/guide/ch-02-01/)
 * [Примеры разработки](/guide/ch-03-01/)
