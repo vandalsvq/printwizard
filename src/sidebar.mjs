@@ -8,6 +8,7 @@ export default [
         "label": "Обзор",
         "slug": "guide"
       },
+      "guide/quick-start",
       {
         "label": "Про PrintWizard",
         "items": [
