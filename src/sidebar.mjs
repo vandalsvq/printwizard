@@ -18,7 +18,6 @@ export default [
           },
           "guide/ch-01-02",
           "guide/ch-01-03",
-          "guide/pechat-po-ssylke",
           "guide/ch-01-04",
           "guide/sborka-v-ci",
           "guide/ch-01-05",

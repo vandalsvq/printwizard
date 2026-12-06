@@ -231,10 +231,6 @@
     "summary_prefix": "Пакетная печать",
     "split_sections": ["Своя команда пакетной печати"]
   },
-  "guide/pechat-po-ssylke.md": {
-    "prefix": "печатьпоссылке",
-    "summary_prefix": "Печать по навигационной ссылке"
-  },
   "guide/ch-01-05.md": {
     "prefix": "сравнение",
     "summary_prefix": "Сравнение макетов"
