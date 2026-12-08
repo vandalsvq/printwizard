@@ -8,6 +8,7 @@ export default [
         "label": "Обзор",
         "slug": "guide"
       },
+      "guide/quick-start",
       {
         "label": "Про PrintWizard",
         "items": [
@@ -17,6 +18,7 @@ export default [
           },
           "guide/ch-01-02",
           "guide/ch-01-03",
+          "guide/pechat-po-ssylke",
           "guide/ch-01-04",
           "guide/sborka-v-ci",
           "guide/ch-01-05",
@@ -58,6 +60,7 @@ export default [
           "guide/ch-02-03",
           "guide/ch-02-04",
           "guide/ch-02-05",
+          "guide/tipy-dannyh",
           "guide/ch-02-06",
           "guide/ch-02-07",
           "guide/ch-02-08",
@@ -122,6 +125,7 @@ export default [
         "label": "Обзор",
         "slug": "history"
       },
+      "history/2027-2027-x",
       "history/2026-2026-x",
       "history/2025-2025-x",
       "history/2024-2024-1",
