@@ -1,6 +1,6 @@
 # pw-llm-bundle v1
-# pw_public_commit_sha: 9e0b0daf8fca8250d69b0656d590bcbbd438bf14
-# build_timestamp: 2026-12-06T21:20:59Z
+# pw_public_commit_sha: bcb1c66200d76dede39bacf043acf2e6088c96fb
+# build_timestamp: 2026-12-08T07:29:20Z
 # topics_count: 474
 # section: api = API pw_Схема и pw_Исполнитель (программная работа с макетом)
 # section: libreoffice = Установка LibreOffice
