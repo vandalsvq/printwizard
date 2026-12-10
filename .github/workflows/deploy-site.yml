@@ -4,7 +4,7 @@ name: Deploy site
 #   1) build-yc        — npm build → dist/ → Yandex Object Storage (printwizard.ru) + сброс CDN.
 #   2) build/deploy-gh — статическая заглушка gh-pages-stub/ → GitHub Pages
 #                        (старый адрес документации редиректит на printwizard.ru).
-# Источник документации — src/content/docs (см. CLAUDE.md / plans/pw-263).
+# Источник документации — src/content/docs (см. AGENTS.md).
 
 on:
   push:
