@@ -7,7 +7,7 @@
 //
 // Копируем только рантайм-артефакты (bundle.txt/index.json/listing.txt) и
 // README — каталог topics/ намеренно НЕ публикуем: это внутренние файлы для
-// review в PR (см. CLAUDE.md, «Архитектура сборки docs-llm»).
+// review в PR (см. AGENTS.md и скилл pw-docs-llm).
 //
 // public/docs-llm/ — генерируемый каталог, в git не коммитится (см. .gitignore).
 
