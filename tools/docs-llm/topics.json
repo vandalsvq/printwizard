@@ -134,7 +134,8 @@
   },
   "guide/ch-02-13.md": {
     "prefix": "переносстроки",
-    "summary_prefix": "Перенос строки"
+    "summary_prefix": "Перенос строки",
+    "split_sections": ["Перенос строки"]
   },
   "guide/ch-02-14.md": {
     "prefix": "настройкипечати",
