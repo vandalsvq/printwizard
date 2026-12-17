@@ -22,6 +22,7 @@ export default [
           "guide/ch-01-04",
           "guide/sborka-v-ci",
           "guide/ch-01-05",
+          "guide/konverter-maketov",
           "guide/ch-01-06",
           "guide/tablicy-predstavleniy",
           "guide/ch-01-07",
