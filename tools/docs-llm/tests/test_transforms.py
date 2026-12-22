@@ -157,6 +157,46 @@ class LinksTests(unittest.TestCase):
         result = links.apply(text, "guide/cur.md", resolver)
         self.assertEqual(result, "ref text")
 
+    def test_bracket_template_without_ref_def_preserved(self):
+        def resolver(target_file, anchor):
+            return None
+
+        text = (
+            "Имя вида `[ИмяПараметра][Индекс]` и **[ИмяПараметра][Индекс]** "
+            "сохраняются целиком."
+        )
+        inlined = links.inline_references(text)
+        result = links.apply(inlined, "guide/cur.md", resolver)
+        self.assertIn("`[ИмяПараметра][Индекс]`", result)
+        self.assertIn("**[ИмяПараметра][Индекс]**", result)
+
+    def test_code_spans_and_fences_not_rewritten_as_links(self):
+        def resolver(target_file, anchor):
+            if target_file == "guide/other.md":
+                return "topic.bar"
+            return None
+
+        text = (
+            "См. [`Метод()`](./other.html), но не `[Метод](./other.html)` "
+            "и не `[a][1]`.\n\n"
+            "```markdown\n"
+            "[в блоке](./other.html)\n"
+            "[ref][1]\n\n"
+            "[1]: ./other.html\n"
+            "```\n\n"
+            "[внешняя][1]\n\n"
+            "[1]: ./other.html\n"
+        )
+        inlined = links.inline_references(text)
+        result = links.apply(inlined, "guide/cur.md", resolver)
+        self.assertIn("`Метод()` (см. topic: topic.bar)", result)
+        self.assertIn("`[Метод](./other.html)`", result)
+        self.assertIn("`[a][1]`", result)
+        self.assertIn("[в блоке](./other.html)", result)
+        self.assertIn("[ref][1]", result)
+        self.assertIn("[1]: ./other.html", result)
+        self.assertIn("внешняя (см. topic: topic.bar)", result)
+
 
 class SectionsTests(unittest.TestCase):
     def test_split_h2(self):
